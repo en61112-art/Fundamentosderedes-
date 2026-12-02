@@ -37,5 +37,51 @@ DHCP usa UDP, el servidor escucha en el puerto 67 y el cliente en 68
 El broadcast no cruza routters, un router con ip helper adrres reenvia las solicitudes a un servidor en otra red.
 
 
+### Actividad 3.1
+Capa 2 
+Que es?
+Capa fisica
+Para que sirve?
 
 
+Capa 3
+Que es?
+
+
+Capa 4 
+Que es?
+Capa fisica
+Para que sirve?
+
+### Proceso de transporte
+La capa de transporte lleva los datos entre las aplicaciones de los equipos finales; segementa la informacion en el origen 
+
+### Funciones del transporte 
+Multiplexa: las conversiones usando puertos de modo que varias aplicaciones compartan la misma conexion de red
+Segun el protocolo, tambien controla los erroes, el orden y el flujo de los datos 
+
+### Puertos 
+Un puerto de 16 bits identifica la aplicacion: el 80 es HTTP, el 443 HTTPS y el 53 DNS.
+
+### Seguridad de puertos
+Conviene cerrar los puertos innecesarios y usar un firewall que filtre por puerto y protocolo; herramientas como nmap muestran que puertos 
+
+### TCP 
+esta orientada a conexion y es confiable: usa confirmaciones, rentransmite lo perdido, ordena los segmentos y controla el flujo; se usa en web, correo y transferencia de archivos 
+
+### Conexion TCP
+Antes de enviar datos se establece la conexion en tres pasos SYN, SYN-ACK y ACK, conocidos como acuerdo de tres vías.
+
+### UDP
+Udp es sin conexion y no confirma la entrega pero su encabezado de 8 bytes lo hace rapido, se usa en DNS VoIP, video en vivo y DHCP
+
+### TCP frente a UDP
+TCP con conexion, confiable, mas lento y con encabezado de 20 bytes con minimo
+UDP sin conexion, sin garantia, de entrega mas rapido y con encabezadi de 8 bytes 
+
+### Las cpas superiores de modelo OSI
+Ya vimos las cpas 3 y 4; faltan las tres mas cercanas al usuario: sesion, presentacion y aplicacion, que trabajan con datos, no con paquetes ni rutas
+
+### UDP y TCP con mis propias palabras Actividad 3.2
+UDP: Sin conexion previa, manda datos sin pedir permiso, Si un paquete se pierde no se vuelve a madar.
+TCP: garantia de entrega si un paquete se pierde lo vuelve a mandar
