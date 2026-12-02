@@ -85,3 +85,9 @@ Ya vimos las cpas 3 y 4; faltan las tres mas cercanas al usuario: sesion, presen
 ### UDP y TCP con mis propias palabras Actividad 3.2
 UDP: Sin conexion previa, manda datos sin pedir permiso, Si un paquete se pierde no se vuelve a madar.
 TCP: garantia de entrega si un paquete se pierde lo vuelve a mandar
+
+### Capa 5: Sesion 
+La capa de sesion abre, mantiene y cierra el dialogo entre dos aplicaciones, Una sesion es una conversacion que dura mas que un solo mensaje. INICIAR SESION ES UN SITIO, UNA VIDEOLLAMADA o una conexion a una base de datos 
+
+### Funciones de la capa de sesion 
+Controla el dialogo, inserta puntos de control para reaunudar sin empezar de cero si falla la conexion y hace el cierre ordenado sin perder datos, la unteticacion la suele hacer la aplicacion la suele hacer la aplicacion
