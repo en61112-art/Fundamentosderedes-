@@ -91,3 +91,40 @@ La capa de sesion abre, mantiene y cierra el dialogo entre dos aplicaciones, Una
 
 ### Funciones de la capa de sesion 
 Controla el dialogo, inserta puntos de control para reaunudar sin empezar de cero si falla la conexion y hace el cierre ordenado sin perder datos, la unteticacion la suele hacer la aplicacion la suele hacer la aplicacion
+
+
+### Actividad 3.3
+DNS:(_Domain Name System_ o **Sistema de Nombres de Dominio**) ==es como la guía telefónica de internet==: traduce nombres de dominio fáciles de recordar
+
+VENTAJAS
+Facilita la navegacion ya que no tenemos que memorizar direcciones IP, permite cambiar de servidor sin afectar el nombre del sito y mejorar tanto la velocidad y la seguridad de las colexiones de internet 
+
+DESVENTAJAS 
+Expone las consultas a interceptaciones, ataques de suplantacion y puntos unicos de fallo que pueden dejar servicios inaccesibles 
+
+HTTP vs HTTPS
+**HTTP** (_Hypertext Transfer Protocol_) es el protocolo que permite que un navegador y un servidor intercambien información, como páginas web, imágenes y formularios.
+
+**HTTPS** (_Hypertext Transfer Protocol Secure_) hace lo mismo, pero protege la comunicación mediante **TLS** (antes conocido como SSL).
+
+### Ventajas y desventajas
+
+- **HTTP:** es sencillo de configurar, pero no conviene para enviar contraseñas, datos personales ni pagos porque no protege la conexión.
+- **HTTPS:** protege mejor la privacidad y la integridad de los datos; hoy es el estándar para los sitios web. Requiere configurar un certificado, aunque normalmente su coste y efecto en la velocidad son mínimos.
+
+Capa 6:presentacion 
+La capa de presentacion prepara los datos para que el otro extremo los entienda. Sus tres tareas principales son traducir formatos, comprimir y cifrar 
+
+### Traduccion, comprension y cifrado
+traducir: converit a un formato comun 
+Comprimir: enviar menos bits 
+Cifrar: proteger el contenido, hoy lo hace TLS, el. cndado de HTTPS
+
+
+### Capa 7: Aplicaciones 
+Es la capa con la que interactua el usuario, pero no es el prograna, el el protocolo que el programa usa en la red, el navegador es el programa 
+
+### Clienete servidos y punto a punto 
+
+En el modelo cliente servidor el cliente pide y el servidor responde
+En modelo punto a punto, cada equipo puede puede ser clientes y servidor a la vez
